@@ -17,6 +17,7 @@
 8. sudo nano /var/lib/pgsql/data/pg_hba.conf
 
   host    all    all     127.0.0.1/32     md5
+
   host    all    all     ::1/128          md5
 
 9. sudo systemctl start postgresql
@@ -34,6 +35,7 @@
 
 15. sudo nano /var/lib/pgsql/data/postgresql.conf
     autovacuum=on
+
     autovacuum_vacuum_threshold=1000
 
 16. sudo nano /opt/mirthconnect/conf/mirth.properties
@@ -42,13 +44,18 @@
    database.url = jdbc:postgresql://localhost:5432/mirthdb
 
    database.username = mirthdb
+
    database.password = "YoUr_PaSsWoRd"
 
 17. sudo nano /opt/mirthconnect/mcservice.vmoptions
     -server
+
     -Xms512m
+
     -Xmx1024m
+
     -Djava.awt.headless=true
+
     -Dapple.awt.UIElement=true
 
 18. sudo systemctl restart mcservice
