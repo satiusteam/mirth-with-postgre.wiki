@@ -34,6 +34,7 @@
 14. sudo -u postgres createdb -O mirthdb mirthdb
 
 15. sudo nano /var/lib/pgsql/data/postgresql.conf
+
     autovacuum=on
 
     autovacuum_vacuum_threshold=1000
