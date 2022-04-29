@@ -1,6 +1,6 @@
 1. Get machine with Centos 7 64bit installed 
-   sudo yum install net-tools | epel-release | ntsysv | mc | htop
 
+   sudo yum install net-tools | epel-release | ntsysv | mc | htop
 
 2. sudo yum update
 
