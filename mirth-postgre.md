@@ -60,3 +60,38 @@
     -Dapple.awt.UIElement=true
 
 18. sudo systemctl restart mcservice
+
+Samba
+
+
+rpm -qa | grep samba
+
+yum instqall samba* -y
+
+yum install ntsysv
+
+service smb start
+
+service nmb start
+
+
+useradd mirth
+
+groupadd mirth
+
+usermod -a -G mirth mirth
+
+smbpasswd -a mirth
+
+cd /home/mirth
+
+mkdir interfaces
+
+chown -R mirth:mirth interfaces/
+
+chmod -R 0770 interfaces/
+
+service smb restart
+
+service nmb restart
+
