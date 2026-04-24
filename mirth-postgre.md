@@ -6,6 +6,7 @@ sed -i s/^#baseurl=http/baseurl=http/g /etc/yum.repos.d/CentOS-*
 sed -i s/^mirrorlist=http/#mirrorlist=http/g /etc/yum.repos.d/CentOS-*
 
 yum clean all
+
 yum makecache
 
 
