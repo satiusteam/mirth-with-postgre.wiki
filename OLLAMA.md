@@ -28,7 +28,11 @@ Step 5: Install CUDA Drivers
 
 apt search cuda-drivers
 
-sudo apt install cuda-drivers-550 cuda
+sudo apt update
+
+sudo apt install nvidia-driver-580-open
+
+nvidia-smi
 
 These commands search for and install the CUDA drivers.
 
